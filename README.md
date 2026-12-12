@@ -37,4 +37,4 @@ npm test -- --runInBand
 npm run build
 ```
 
-La documentación de arquitectura, experiencia de usuario, componentes, API y estrategia de pruebas está en [docs/DocumentoTecnico.md](./docs/DocumentoTecnico.md).
+El documento técnico del proyecto se entrega por separado.
