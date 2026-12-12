@@ -1,0 +1,27 @@
+{
+  "eventos": [
+    {
+      "titulo": "Clases de ingles",
+      "tipo": "Evento académico",
+      "fecha": "2000-09-09",
+      "lugar": "Campus ",
+      "cupo": "12",
+      "id": 2
+    }
+  ],
+  "participantes": [
+    {
+      "id": 1,
+      "nombre": "Ana Torres",
+      "correo": "ana@uni.edu",
+      "rol": "Estudiante"
+    }
+  ],
+  "inscripciones": [
+    {
+      "eventoId": 2,
+      "participanteId": 1,
+      "id": 1
+    }
+  ]
+}
